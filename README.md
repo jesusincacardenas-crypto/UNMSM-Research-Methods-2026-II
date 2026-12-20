@@ -30,6 +30,8 @@ The project designs and evaluates **VeriClause-HITL**, a Spanish-language genera
 | [`06_Reproducibility_Audit`](06_Reproducibility_Audit/README.md) | D6 | Reproducibility audit of Jove-Ticona et al. (2026) | Score **8/18**; full analytical but low computational reproducibility |
 | [`07_Model_Card_Datasheet`](07_Model_Card_Datasheet/README.md) | D7 | Model Card + Datasheet (**v0.1**, aligned with D11) | 9 + 7 sections; scorecard 8/8; EU AI Act / Peru Supreme Decree 115-2025-PCM crosswalk |
 | [`11_Responsible_Data_Management`](11_Responsible_Data_Management/README.md) | D11 | Data Management Plan + 12-item legal compliance checklist | FAIR "as open as possible, as closed as necessary"; 6 mandatory gates before processing |
+| [`13_Publication_Ethics_and_Integrity`](13_Publication_Ethics_and_Integrity/README.md) | D13 | Retracted-paper analysis + personal AI use policy | Case of AI-fabricated references (5 of 15 real); GREEN / AMBER / RED policy |
+| [`14_Reviewers_Chair`](14_Reviewers_Chair/README.md) | D14 | Calibration review, rigor lab, protocol self-review | Power analysis: **≈155–231 queries**; self-review score 3.60/5 |
 
 Each folder has its own `README.md` that summarises the corresponding report and lists its files.
 
@@ -43,8 +45,12 @@ Each folder has its own `README.md` that summarises the corresponding report and
 6. **D6 — Auditing others.** Audits the closest antecedent (study A7 of D4). The lessons (independent gold standard, unit of analysis, repeated runs, a frozen package) are carried back into the protocol.
 7. **D7 — Documentation.** Documents the planned artefact and dataset with a Model Card and a Datasheet, keeping specification, proxy evidence and course demonstrations apart. **v0.1** fills the earlier "UNKNOWN" fields using D11.
 8. **D11 — Responsible data management.** Data Management Plan (7 sections) and legal compliance checklist (12 items). It covers on-premise de-identification with a residual re-identification test, the access levels, retention and deletion rules, and the gates that must be closed before any contract text is processed.
+9. **D13 — Publication ethics.** Analyses a paper retracted for AI-fabricated references and sets a signed personal AI use policy (GREEN / AMBER / RED zones, disclosure statement, prompt log). The policy governs how AI is used in the thesis.
+10. **D14 — The reviewer's chair.** Calibrates the author's reviewing against an instructor key. Runs a rigor lab (seeds, independence, power) and applies it to the thesis: 155–231 queries for 80% power, with sample size counted in queries rather than runs. Reviews the author's own protocol (3.60/5) and names the fatal risk to watch (knowledge-base/query leakage).
 
 ## Recent updates (December 2026)
+
+- **D13 and D14 added:** publication ethics and AI use policy; reviewer's chair (calibration, rigor lab, self-review).
 
 - **D11 added:** Data Management Plan and Legal Compliance Checklist (`.pdf` + `.docx`).
 - **D7 updated to v0.1:** the report and the Markdown files (`model_card.md`, `datasheet.md`, `regulatory_crosswalk.md`, `documentation_scorecard.md`, `REPRODUCIBILITY_REPORT.md`) now match D11. They add candidate models and licences, the de-identification pipeline and threshold, the timeframe, and the retention and deletion rules. No result was changed.

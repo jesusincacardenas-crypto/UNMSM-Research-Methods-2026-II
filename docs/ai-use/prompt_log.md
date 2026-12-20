@@ -19,5 +19,8 @@ Deliverable 11 ("Declaration on the use of AI").
 | _TO COMPLETE_ | D11 | Claude (Anthropic) | Formatting and drafting support for the DMP and checklist | Content of deliverables D1–D7 (author's own work) | _TO COMPLETE: list the prompts used_ | Text reviewed and corrected; legal references checked in El Peruano, gob.pe and SBS |
 | 2026-12-20 | Repository (all) | Claude Code (Anthropic) | Write and complete the README files; sync the D7 Markdown files to v0.1; add licence files and this log | Text extracted from the author's own deliverable PDFs (D3, D4, D6, D7, D11) | Every README; `model_card.md`, `datasheet.md` and related files updated to match the D7 v0.1 report | Reviewed by the author before submission |
 
+| _TO COMPLETE_ | D13 | Claude (Anthropic) + web search | Drafting the retracted-paper analysis and the policy document; locating the retraction case | Author's instructions, earlier deliverables, Session 13 materials | _TO COMPLETE: list the prompts used_ | Case chosen by the author; quotes and metadata checked against the retraction notice |
+| _TO COMPLETE_ | D14 | Claude (Anthropic) | Lab notebook, first draft of the calibration scoring sheet, and the report | Author's instructions, Session 14 materials, earlier deliverables | _TO COMPLETE: list the prompts used_ | Scores, lab results and self-review reviewed by the author |
+
 > Entries marked _TO COMPLETE_ must be filled in by the author with the actual prompts or a
 > faithful summary of them. Do not reconstruct prompts that were not recorded.

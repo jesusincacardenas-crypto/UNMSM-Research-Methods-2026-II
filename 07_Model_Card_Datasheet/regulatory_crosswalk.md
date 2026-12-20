@@ -5,7 +5,7 @@ _Educational gap analysis only; not a conformity assessment._
 | Element | Maps to | Status | Needs attention |
 |---|---|---|---|
 | EU AI Act IV(1) General description: purpose, provider, version | Model details; Intended use | COVERED | - |
-| EU AI Act IV(2) Development process: data, design choices, methods | Training data; Evaluation data; Metrics | PARTIAL | LLM and version, knowledge-base snapshot and evaluation data not yet fixed. |
+| EU AI Act IV(2) Development process: data, design choices, methods | Training data; Evaluation data; Metrics | PARTIAL | LLM candidates named but not frozen; knowledge-base snapshot and evaluation data not yet fixed. |
 | EU AI Act IV(3) Monitoring, functioning & control; accuracy by group | Factors; Quantitative analyses | PARTIAL | Disaggregation planned; no artefact results yet. |
 | EU AI Act IV(4) Appropriateness of performance metrics | Metrics | COVERED | Primary, secondary and process metrics justified in the protocol. |
 | EU AI Act IV(5) Risk management: foreseeable risks & mitigations | Ethical considerations | COVERED | - |

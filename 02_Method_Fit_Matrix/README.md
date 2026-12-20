@@ -1,6 +1,14 @@
 # 02 · Method Fit Matrix (Deliverable No. 2)
 
-**File:** `Method_Fit_Matrix_Deliverable_2_(Jesus_Inca).pdf`
+| | |
+|---|---|
+| **Course** | Research Methods and Scientific Integrity in AI and Advanced Technologies |
+| **Program** | Doctoral Program in Deep Tech, AI & Emerging Technologies — UNMSM |
+| **Student** | Eng. Jesús Vicente Inca Cárdenas |
+| **Instructor** | Dr. Loveleen Gaur |
+| **Term** | 2026-II |
+
+**File:** [`Method_Fit_Matrix_Deliverable_2_(Jesus_Inca).pdf`](<Method_Fit_Matrix_Deliverable_2_(Jesus_Inca).pdf>)
 
 ## Summary
 
@@ -53,3 +61,7 @@ A narrowly scoped controlled comparison against a standard RAG baseline is inclu
 - Focused lawyer/specialist feedback
 
 **Prerequisites:** institutional authorization, banking-secrecy compliance (Ley 26702), data protection (Ley 29733), de-identification of contract text, local/on-premise processing where feasible, and human authority over any adopted clause.
+
+## Follow-up in later deliverables
+- **D3** puts the selected DSR design into operation: Peffers et al. (2007) cycle, FEDS evaluation episodes, conditions B0–B3, expert gold standard and preregistration.
+- The scoping decision (1 prototype, 1 institution, 1 clause family, 2–3 primary outcomes) is kept in D3, D7 and D11.

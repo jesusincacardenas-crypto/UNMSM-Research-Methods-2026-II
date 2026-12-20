@@ -1,5 +1,19 @@
 # Entregable 05 — Pipeline de ML reproducible (clasificación de tipo de cláusula)
 
+| | |
+|---|---|
+| **Curso** | Research Methods and Scientific Integrity in AI and Advanced Technologies |
+| **Programa** | Doctorado en Deep Tech, IA y Tecnologías Emergentes — UNMSM |
+| **Estudiante** | Ing. Jesús Vicente Inca Cárdenas |
+| **Docente** | Dra. Loveleen Gaur |
+| **Periodo** | 2026-II |
+| **Informe** | [`D5_Reproducible_ML_Report_Jesus_Inca.pdf`](D5_Reproducible_ML_Report_Jesus_Inca.pdf) |
+
+> **English summary.** A fully reproducible clause-type classification pipeline (TF-IDF + logistic regression on a
+> 3,000-clause LEDGAR subset, 20 classes). It uses Git + DVC + MLflow + Docker, 7 seeds and an automated
+> "stranger test". Headline result: macro-F1 **0.9239 ± 0.0011** across 7 seeds, against 0.0048 for the majority
+> baseline. Only public data are used.
+
 **Objetivo:** demostrar que cualquier resultado reportado se puede volver a obtener *exactamente*,
 por el autor o por un tercero. El número que importa no es la mejor corrida sino la **estabilidad
 entre semillas** (media ± DE).
@@ -105,9 +119,10 @@ reemplaza a propósito con `--update-reference`.
   de hiperparámetros dentro de la validación cruzada.
 - **Baseline de clase mayoritaria.** Con clases balanceadas da accuracy = 1/20 = 0.05; es la versión
   mínima del B0 de la tesis.
-- **Remoto de DVC.** No hay un remoto configurado: el dataset se reconstruye byte por byte desde la
-  revisión fijada del Hub y DVC verifica el MD5. Para compartir el caché, añadir uno con
-  `dvc remote add -d storage <ruta-o-url>` y `dvc push`.
+- **Remoto de DVC.** El remoto `storage` es un directorio local en la máquina del autor (solo contiene datos
+  públicos de LEDGAR). Para cualquier otra persona, el dataset se reconstruye byte por byte desde la
+  revisión fijada del Hub y DVC verifica el MD5. Para compartir el caché, apuntar el remoto a una ruta o URL
+  compartida con `dvc remote modify storage url <ruta-o-url>` y ejecutar `dvc push`.
 
 ## Relación con la tesis (protocolo D3)
 
@@ -117,3 +132,8 @@ reemplaza a propósito con `--update-reference`.
 | Snapshot fechado y versionado del corpus | Revisión del Hub fijada + DVC/MD5 |
 | Prerregistro y versionado de prompts, semillas y artefactos | `params.yaml`, MLflow y `results/manifest.json` |
 | Comparación contra baselines | Baseline de clase mayoritaria (B0 mínimo) |
+
+## Uso posterior
+
+- **D7** reutiliza este subconjunto de LEDGAR (MD5 `bc995ef9…`) para los ejercicios de la Model Card.
+- **D11** cita este andamiaje (Git + DVC + MLflow) como base del versionado del plan de gestión de datos.

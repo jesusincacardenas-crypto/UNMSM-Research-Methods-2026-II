@@ -9,6 +9,6 @@
 - ✅ Metrics disaggregated (per-class / per-group)
 - ✅ Dataset 'should NOT be used for' stated
 - ✅ Collection process described
-- ✅ Gaps flagged honestly ('unknown')
+- ✅ Gaps flagged honestly ('unknown') — v0.1: candidates, rules or UNKNOWN where still open
 
 > Evaluates documentation completeness and transparency, not empirical performance.

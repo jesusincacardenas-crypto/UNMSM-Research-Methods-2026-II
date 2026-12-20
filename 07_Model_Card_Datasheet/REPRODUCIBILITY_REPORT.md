@@ -6,8 +6,9 @@ _Generated 2026-10-22 19:45 UTC_
 - RANDOM_STATE = 42; data = LEDGAR subset from Deliverable 5, MD5 bc995ef9bacb814a07d06dbecad47ad0
 
 ## Doctoral artefact status
-- VeriClause-HITL v0.0 — research specification; no thesis results claimed.
-- LLM, knowledge-base snapshot, prompts and gold standard not yet frozen.
+- VeriClause-HITL v0.1 (updated 2026-12-20 to align with Deliverable 11) — research specification; no thesis results claimed.
+- LLM candidates named (Qwen3 / Mistral Small, BGE-M3) but not frozen; knowledge-base snapshot, prompts and gold standard not yet frozen.
+- No contract extracted or de-identified for research purposes as of December 2026.
 - Documentation scorecard: 8/8.
 
 ## Integrity boundary

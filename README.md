@@ -29,7 +29,7 @@ The project designs and evaluates **VeriClause-HITL**, a Spanish-language genera
 | [`05_Reproducible_ML_Pipeline`](05_Reproducible_ML_Pipeline/README.md) | D5 | Reproducible ML pipeline (Git + DVC + MLflow + Docker) | Clause-type macro-F1 **0.9239 ± 0.0011** over 7 seeds; automated stranger test |
 | [`06_Reproducibility_Audit`](06_Reproducibility_Audit/README.md) | D6 | Reproducibility audit of Jove-Ticona et al. (2026) | Score **8/18**; full analytical but low computational reproducibility |
 | [`07_Model_Card_Datasheet`](07_Model_Card_Datasheet/README.md) | D7 | Model Card + Datasheet (**v0.1**, aligned with D11) | 9 + 7 sections; scorecard 8/8; EU AI Act / Peru Supreme Decree 115-2025-PCM crosswalk |
-| [`11_Responsabible_Data_Management`](11_Responsabible_Data_Management/README.md) | D11 | Data Management Plan + 12-item legal compliance checklist | FAIR "as open as possible, as closed as necessary"; 6 mandatory gates before processing |
+| [`11_Responsible_Data_Management`](11_Responsible_Data_Management/README.md) | D11 | Data Management Plan + 12-item legal compliance checklist | FAIR "as open as possible, as closed as necessary"; 6 mandatory gates before processing |
 
 Each folder has its own `README.md` that summarises the corresponding report and lists its files.
 
@@ -48,12 +48,21 @@ Each folder has its own `README.md` that summarises the corresponding report and
 
 - **D11 added:** Data Management Plan and Legal Compliance Checklist (`.pdf` + `.docx`).
 - **D7 updated to v0.1:** the report and the Markdown files (`model_card.md`, `datasheet.md`, `regulatory_crosswalk.md`, `documentation_scorecard.md`, `REPRODUCIBILITY_REPORT.md`) now match D11. They add candidate models and licences, the de-identification pipeline and threshold, the timeframe, and the retention and deletion rules. No result was changed.
-- **D4 updated:** a human verification sample of 150 records (sheet `Revision_150`) was added, together with a corrected screening log (`D4_screening_log_Inca_corregido.xlsx`).
+- **D4 updated:** a human verification sample of 150 records (sheet `Revision_150`) was added, together with a corrected screening log. The log keeps the name the report cites (`D4_screening_log_Inca.xlsx`).
 - READMEs were added or completed for every deliverable.
+- Added `LICENSE` (MIT), `LICENSE-docs.md` (CC BY 4.0) and the AI-use log `docs/ai-use/prompt_log.md`. Renamed the D11 folder to `11_Responsible_Data_Management`.
 
 ## Licences
 
-Code: MIT. Documentation: CC BY 4.0 (as proposed in D11). The LEDGAR subset follows its source licence (CC BY 4.0, LexGLUE release).
+- **Code** (scripts, pipeline, notebooks): MIT. See [`LICENSE`](LICENSE).
+- **Documentation** (reports, READMEs, Model Card, Datasheet, figures): CC BY 4.0. See [`LICENSE-docs.md`](LICENSE-docs.md).
+- **Third-party material keeps its own licence.** The LEDGAR subset is CC BY 4.0 (LexGLUE release). The audited paper in `06_Reproducibility_Audit/` belongs to its authors and publisher (IJACSA, open access).
+
+The licences follow the proposal in D11, Section 2.
+
+## AI-use disclosure
+
+Use of generative AI in preparing these deliverables is logged in [`docs/ai-use/prompt_log.md`](docs/ai-use/prompt_log.md), as declared in D4 and D11.
 
 ## Confidentiality note
 

@@ -12,7 +12,7 @@
 | File | Content |
 |---|---|
 | [`D4_Mini_Systematic_Review_Jesus_Inca.pdf`](D4_Mini_Systematic_Review_Jesus_Inca.pdf) | Final report: search, selection, 10 included studies, PRISMA flow diagram, gap analysis, limitations |
-| [`D4_screening_log_Inca_corregido.xlsx`](D4_screening_log_Inca_corregido.xlsx) | Full screening log (corrected version), described below |
+| [`D4_screening_log_Inca.xlsx`](D4_screening_log_Inca.xlsx) | Full screening log (corrected version), described below. This is the file name cited in the report |
 
 ### Screening log sheets
 | Sheet | Content |
@@ -81,7 +81,7 @@ One human reviewer; Block C lacks the terms *legal*/*law*; eligibility was judge
 ## Revision history
 - **v1:** initial report and screening log.
 - **v2:** added the human verification sample of 150 records (sheet `Revision_150`) and updated the report.
-- **v3 (current):** corrected screening log (`D4_screening_log_Inca_corregido.xlsx`), which replaces the earlier `D4_screening_log_Inca.xlsx`.
+- **v3 (current):** corrected screening log. It was briefly stored as `D4_screening_log_Inca_corregido.xlsx` and renamed back to `D4_screening_log_Inca.xlsx`, the name cited in the report (Section 7).
 
 ## Role in the research arc
 The review replaces the preliminary evidence map of D3, Section 04. Study A7 (Jove-Ticona et al., 2026) is the paper audited in D6.

@@ -19,7 +19,7 @@ Session 7 deliverable: a **Model Card** (Mitchell et al., 2019) for the doctoral
 **Pre-implementation specification.** The artefact has not been built or evaluated, and no thesis result is claimed. As of December 2026, no contract has been extracted or de-identified for research purposes. Fields that are still open are marked `UNKNOWN — to investigate`.
 
 ## What changed in v0.1 (20 December 2026)
-v0.1 aligns the documentation with the Data Management Plan of [Deliverable 11](../11_Responsabible_Data_Management/README.md). **No result was added or changed.**
+v0.1 aligns the documentation with the Data Management Plan of [Deliverable 11](../11_Responsible_Data_Management/README.md). **No result was added or changed.**
 
 | Section | v0.0 (22 Oct 2026) | v0.1 (20 Dec 2026) |
 |---|---|---|
